@@ -59,15 +59,15 @@ ffa_col = "post_pred"
 
 # Define VFA Curve (should have same return periods as ffa)
 vfile = 'el_vado_vfa.csv'
-vfa_col = ["96","168"]  # specify the column(s), columns names should be durations in hours (1, 2, etc.), used for volume scaling
+vfa_col = "168"  # specify the column(s), columns names should be durations in hours (1, 2, etc.), used for volume scaling
 
 # Load Hydrograph(s)
-hfile = 'el_vado_three_hydrographs.csv'
+hfile = 'el_vado_hydrographs.csv'
 hydro_sel = "all"  # List of which hydrographs to scale (column name) or "all"
 duration = 7  # hydrograph duration in days
 
 # Select Methods
-scaleby = "balanced"  # "peaks&volumes", "peaks", "volumes", "balanced", "peaksonly", "volumesonly", or "modpav"
+scaleby = "modpav"  # "peaks&volumes", "peaks", "volumes", "balanced", "peaksonly", "volumesonly", or "modpav"
 rp_sel = "all"  # "all" or list of RPs for which to produce hydrographs, must correspond to RPs in ffile and vfile
 baseflow = True  # True to include transition from baseflow to scaled hydrograph
 plotmin = 10
