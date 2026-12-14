@@ -62,7 +62,7 @@ vfile = 'el_vado_vfa.csv'
 vfa_col = '96'  # specify the column(s), columns names should be durations in hours (1, 2, etc.), used for volume scaling
 
 # Load Hydrograph(s)
-hfile = 'el_vado_hydrographs_1_2_5.csv'
+hfile = 'el_vado_hydrographs.csv'
 hydro_sel = "all"  # List of which hydrographs to scale (column name) or "all"
 duration = 7  # hydrograph duration in days
 
