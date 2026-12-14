@@ -64,10 +64,10 @@ vfa_col = '96'  # specify the column(s), columns names should be durations in ho
 # Load Hydrograph(s)
 hfile = 'el_vado_hydrographs.csv'
 hydro_sel = "all"  # List of which hydrographs to scale (column name) or "all"
-duration = 7  # hydrograph duration in days
+duration = 4  # hydrograph duration in days
 
 # Select Methods
-scaleby = "balanced"  # "peaks&volumes", "peaks", "volumes", "balanced", "peaksonly", "volumesonly", or "modpav"
+scaleby = "modpav"  # "peaks&volumes", "peaks", "volumes", "balanced", "peaksonly", "volumesonly", or "modpav"
 rp_sel = "all"  # "all" or list of RPs for which to produce hydrographs, must correspond to RPs in ffile and vfile
 baseflow = True  # True to include transition from baseflow to scaled hydrograph
 plotmin = 10
@@ -76,7 +76,7 @@ plotmax = 30000
 # Additional settings for balanced hydrographs
 plot_construct = True  # True to plot evolution of balanced hydrographs.
 type = "beard"  # "peaked", "spiked", or "beard"
-balanced_cols = ["96","168"]  # columns to be used for balance hydrographs
+balanced_cols = ["96"]  # columns to be used for balance hydrographs
 #balanced_cols = ["96"]  # columns to be used for balance hydrographs
 
 # check against PMF (if None, no calculation will be completed)
