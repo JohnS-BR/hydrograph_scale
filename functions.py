@@ -404,7 +404,7 @@ def pav_scale(peak_rp, Q_rp, hydro, baseflow=False, partial=False):
     # If not, determine mean flow for duration
     else:
         hydro_dur = pd.DataFrame(hydro)
-        vol_dur = hydro_dur.rolling(partial).mean()
+        vol_dur = hydro_dur.rolling(partial).mean().iloc[:, 0]
         vol_dur_end = int(vol_dur.idxmax() + 1)
         vol_dur_beg = int(vol_dur_end - int(partial))
         m = (Q_rp * partial - q_max * partial) / sum(q_max - output[vol_dur_beg:vol_dur_end])
