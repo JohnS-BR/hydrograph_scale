@@ -67,7 +67,7 @@ hydro_sel = "all"  # List of which hydrographs to scale (column name) or "all"
 duration = 7  # hydrograph duration in days
 
 # Select Methods
-scaleby = "balanced"  # "peaks&volumes", "peaks", "volumes", "balanced", "peaksonly", "volumesonly", or "modpav"
+scaleby = "peaks&volumes"  # "peaks&volumes", "peaks", "volumes", "balanced", "peaksonly", "volumesonly", or "modpav"
 rp_sel = "all"  # "all" or list of RPs for which to produce hydrographs, must correspond to RPs in ffile and vfile
 baseflow = True  # True to include transition from baseflow to scaled hydrograph
 plotmin = 10
